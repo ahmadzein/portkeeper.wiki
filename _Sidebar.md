@@ -21,6 +21,7 @@
 * [Architecture](Architecture)
 
 ## Community
+* [Community](Community)
 * [Contributing](Contributing)
 * [FAQ](FAQ)
 * [Changelog](Changelog)
